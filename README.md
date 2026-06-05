@@ -6,7 +6,7 @@ The PWM signal is generated and controlled by user input through the HPS termina
 
 ---
 
-## 🧩 Overview
+## Overview
 
 The program runs on the **HPS (ARM Cortex-A9)** side under the embedded Linux environment.  
 It performs the following tasks:
@@ -20,7 +20,7 @@ The design is useful as a reference for basic signal generation and control usin
 
 ---
 
-## ⚙️ Hardware & Software Requirements
+## Hardware & Software Requirements
 
 - **Development Board:** Terasic DE10-Nano (Intel Cyclone V SoC)
 - **Processor:** ARM Cortex-A9 (HPS)
@@ -33,7 +33,7 @@ The design is useful as a reference for basic signal generation and control usin
 
 ---
 
-## 🧠 Functional Description
+## Functional Description
 
 1. The user runs the compiled C program on the **HPS Linux terminal**.  
 2. The program waits for keyboard input:
@@ -46,7 +46,7 @@ In advanced applications, this can be extended to hardware-timed PWM using FPGA 
 
 ---
 
-## 🖥️ How to Run
+## How to Run
 
 1. Boot the DE10-Nano board with the provided **Linux SD card**.
 2. Transfer the executable (or C source file) to the board using SCP or USB.
